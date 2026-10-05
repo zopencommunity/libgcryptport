@@ -7,7 +7,7 @@ export ZOPEN_STABLE_DEPS="make sed diffutils libgpgerror"
 export ZOPEN_BUILD_LINE="STABLE"
 export ZOPEN_EXTRA_CFLAGS="${ZOPEN_EXTRA_CFLAGS} -O0"
 export ZOPEN_COMP=CLANG
-export ZOPEN_RUNTIME_DEPS="libgpgerror"
+export ZOPEN_BUILDTIME_DEPS="libgpgerror"
 export USE_CLANG_WRAPPER=1
 
 zopen_check_results()
